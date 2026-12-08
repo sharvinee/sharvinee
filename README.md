@@ -1,12 +1,10 @@
-# Hi, I'm Sharvinee Ragunatha Rao!
+# Hi, I'm Sharvinee Ragunatha Rao! 
+> Physician turned AI builder creating reliable, evidence-backed workflows for healthcare operations.
 
-**Clinical Operations Fellow @ Ravenswood Family Health Center** | Applied AI Engineering, Agentic Evals
+**Clinical Operations Fellow @ Ravenswood Family Health Center **    
+Past: Medical doctor (MOH, MY)   
+MBBS @ University of Malaya | MS in Health Informatics @ UT Southwestern Medical Center
 
-Two years ago, I transitioned from practicing medicine in Malaysia to building tools that make healthcare run more smoothly. While I was a full-time clinician, I saw everyone everyone doing things the hard way when the alternative was obvious. I became interested in figuring out how to do things more efficiently so I started finding ways to work smarter with limited resources. For example, before I left the Wound Care Department at my previous hospital, I built an automated Excel receipt generator that saved staff hours of manual data entry every workshop season. 
-
-I also taught myself how to code and went on to earn a **Master's in Health Informatics from UT Southwestern Medical Center**.
-
-I enjoy **building AI tools that help teams maximize their efficiency and productivity** in any setting. Right now, my focus is on Clinical Operations, where I bring a fresh perspective on how digital and AI transformations can drive improvements. **My goal is to bring my skills to organizations where I can make a widespread operational impact in the healthcare industry**.
 
 ---
 
@@ -49,6 +47,17 @@ A web application for healthcare teams that imports patient panel data, generate
 **Web, Cloud & Data:** FastAPI, Flask, Streamlit, AWS, Databricks
 **DevOps & Tools:** Git, Docker  
 **Focus Areas:** Applied AI Engineering in Healthcare, Agentic Evals
+
+
+---
+
+## My Story
+
+Two years ago, I transitioned from practicing medicine in Malaysia to building tools that make healthcare run more smoothly. While I was a full-time clinician, I saw everyone everyone doing things the hard way when the alternative was obvious. I became interested in figuring out how to do things more efficiently so I started finding ways to work smarter with limited resources. For example, before I left the Wound Care Department at my previous hospital, I built an automated Excel receipt generator that saved staff hours of manual data entry every workshop season.
+
+I also taught myself how to code and went on to earn a Master's in Health Informatics from UT Southwestern Medical Center.
+
+I enjoy building AI tools that help teams maximize their efficiency and productivity in any setting. Right now, my focus is on Clinical Operations, where I bring a fresh perspective on how digital and AI transformations can drive improvements. My goal is to bring my skills to organizations where I can make a widespread operational impact in the healthcare industry.
 
 
 ---
