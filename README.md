@@ -43,9 +43,9 @@ A web application for healthcare teams that imports patient panel data, generate
 ## Skills
 
 **Languages:** Python, SQL, R  
-**AI Engineering & Evals:** LangChain, LangSmith, OpenAI API, RAG & Agent Evaluation  
-**Web, Cloud & Data:** FastAPI, Flask, Streamlit, AWS, Databricks
-**DevOps & Tools:** Git, Docker  
+**AI Engineering & Evals:** LangChain, LangSmith, OpenAI API, RAG & Agent Evaluation     
+**Web, Cloud & Data:** FastAPI, Flask, Streamlit, AWS, Databricks, Power BI, Tableau     
+**DevOps:** Git, Docker       
 **Focus Areas:** Applied AI Engineering in Healthcare, Agentic Evals
 
 
