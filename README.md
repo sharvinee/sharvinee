@@ -1,7 +1,7 @@
 # Hi, I'm Sharvinee Ragunatha Rao! 
 > Physician turned AI builder creating reliable, evidence-backed workflows for healthcare operations.
 
-**Clinical Operations Fellow @ Ravenswood Family Health Center **    
+**Clinical Operations Fellow @ Ravenswood Family Health Center**    
 Past: Medical doctor (MOH, MY)   
 MBBS @ University of Malaya | MS in Health Informatics @ UT Southwestern Medical Center
 
